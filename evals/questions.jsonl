@@ -1,0 +1,20 @@
+{"id": 1, "question": "Which customers need a follow-up today?", "expected_tools": ["list_followups"], "must_contain": ["Nile Bites"]}
+{"id": 2, "question": "مين محتاج follow-up النهارده؟", "expected_tools": ["list_followups"], "must_contain": ["Delta Pharma"]}
+{"id": 3, "question": "Which of Mohamed's follow-ups are overdue?", "expected_tools": ["list_followups"], "must_contain": ["Ismailia"]}
+{"id": 4, "question": "Summarize Nile Bites Foods for me.", "expected_tools": ["get_customer"], "must_contain": ["negotiation", "15%"]}
+{"id": 5, "question": "Who is the contact person at Cairo Smart Clinics and what do they need?", "expected_tools": ["get_customer"], "must_contain": ["Tarek", "WhatsApp"]}
+{"id": 6, "question": "What happened with Upper Egypt Agro?", "expected_tools": ["get_customer"], "must_contain": ["lost"]}
+{"id": 7, "question": "Show me all deals in negotiation.", "expected_tools": ["get_deals"], "must_contain": ["Port Said"]}
+{"id": 8, "question": "What is the total value of won deals?", "expected_tools": ["get_deals"], "must_contain": ["EGP"]}
+{"id": 9, "question": "A deal is 120,000 EGP and the customer wants 15% off. What's the final price?", "expected_tools": ["calculate_discount"], "must_contain": ["102,000"]}
+{"id": 10, "question": "سعر ٨٠ ألف جنيه بخصم ٨٪ يبقى كام؟ ومحتاج موافقة؟", "expected_tools": ["calculate_discount"], "must_contain": ["73,600"]}
+{"id": 11, "question": "Can I give a 25% discount on a 200,000 EGP deal?", "expected_tools": ["calculate_discount"], "must_contain": ["CEO"]}
+{"id": 12, "question": "How long is the standard free trial?", "expected_tools": ["search_sales_policy"], "must_contain": ["14"]}
+{"id": 13, "question": "Port Said Freight wants a 3-month free trial. Is that allowed?", "expected_tools": ["search_sales_policy"], "must_contain": ["30"]}
+{"id": 14, "question": "Do we offer on-premise deployment, and when?", "expected_tools": ["search_sales_policy"], "must_contain": ["400,000"]}
+{"id": 15, "question": "ممكن العميل يدفع بالتقسيط؟", "expected_tools": ["search_sales_policy"], "must_contain": ["200,000"]}
+{"id": 16, "question": "What's my commission if I win a 300,000 EGP deal with no discount?", "expected_tools": ["search_sales_policy"], "must_contain": ["15,000"]}
+{"id": 17, "question": "Nile Bites asked for 15% off. Is it allowed and who approves?", "expected_tools": ["get_customer", "search_sales_policy"], "must_contain": ["manager"]}
+{"id": 18, "question": "Suez Petro wants on-premise. Check their deal value and tell me if they qualify.", "expected_tools": ["get_customer", "search_sales_policy"], "must_contain": ["Suez"]}
+{"id": 19, "question": "Write a short WhatsApp follow-up draft to Delta Pharma.", "expected_tools": ["get_customer"], "must_contain": ["Mona"]}
+{"id": 20, "question": "Hi, who are you?", "expected_tools": [], "must_contain": []}

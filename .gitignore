@@ -1,0 +1,12 @@
+.env
+__pycache__/
+data/crm.db
+data/chroma/
+evals/results_*.json
+.venv/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+*.pyc
