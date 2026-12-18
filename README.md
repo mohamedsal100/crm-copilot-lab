@@ -5,6 +5,8 @@ the agent answers from the CRM database and the sales policy, using tools for ev
 
 > Practice version of a real CRM copilot: fake data, same architecture.
 
+![CRM Copilot UI](docs/ui.png)
+
 ## What it can do
 
 | Ask | Tool(s) used |
