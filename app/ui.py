@@ -91,7 +91,7 @@ if prompt:
             except Exception as error:  # show the problem instead of a stack trace
                 out = None
                 text = str(error)
-                failure = ("The model provider's rate limit was reached. Wait a few minutes or change the model in the sidebar."
+                failure = ("The model provider's rate limit was reached. Wait a few minutes, or switch the model in the sidebar (for example groq:openai/gpt-oss-20b, which has a separate limit)."
                            if "429" in text or "rate limit" in text.lower() else text[:300])
             seconds = time.time() - start
         if out is None:

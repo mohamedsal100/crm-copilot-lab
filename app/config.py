@@ -12,6 +12,6 @@ POLICY_PATH = ROOT / "data" / "sales_policy.md"
 CHROMA_DIR = ROOT / "data" / "chroma"
 
 # "provider:model". Any chat model that supports tool calling works.
-CHAT_MODEL = os.getenv("CHAT_MODEL", "groq:llama-3.3-70b-versatile")
+CHAT_MODEL = os.getenv("CHAT_MODEL", "groq:openai/gpt-oss-120b")
 # Embeddings for the sales-policy RAG.
 EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "text-embedding-3-small")
