@@ -42,6 +42,14 @@ def build_agent(model_name: str = CHAT_MODEL, with_memory: bool = True):
     return builder.compile(checkpointer=InMemorySaver() if with_memory else None)
 
 
+def _as_text(content) -> str:
+    """Some providers (Gemini) return a list of content blocks instead of a string."""
+    if isinstance(content, str):
+        return content
+    parts = [b if isinstance(b, str) else b.get("text", "") for b in content if isinstance(b, (str, dict))]
+    return "".join(parts)
+
+
 def ask(agent, question: str, thread_id: str = "cli") -> dict:
     """Run one turn. Returns the final answer and the names of tools that were called."""
     result = agent.invoke(
@@ -52,7 +60,7 @@ def ask(agent, question: str, thread_id: str = "cli") -> dict:
     # Only look at messages produced in this turn (after the last user message).
     last_user = max(i for i, m in enumerate(new_msgs) if m.type == "human")
     tools_called = [tc["name"] for m in new_msgs[last_user:] if m.type == "ai" for tc in (m.tool_calls or [])]
-    return {"answer": new_msgs[-1].content, "tools_called": tools_called}
+    return {"answer": _as_text(new_msgs[-1].content), "tools_called": tools_called}
 
 
 if __name__ == "__main__":
