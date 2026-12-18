@@ -92,6 +92,7 @@ and record the scores here:
 |---|---|---|---|---|
 | 2026-12-18 | groq:openai/gpt-oss-120b | 19/20 (95%) | 19/20 (95%) | baseline. Misses: #4 (answer correct, but "15 %" with a space fails the "15%" substring check), #17 (skipped `get_customer`) |
 | 2026-12-18 | groq:openai/gpt-oss-120b | 20/20 (100%) | 20/20 (100%) | checker ignores spaces before `%`; prompt: call `get_customer` first whenever a customer is named |
+| 2026-12-18 | groq:openai/gpt-oss-20b | 19/20 (95%) | 20/20 (100%) | smaller model, same prompt. Miss: #11 (answer correct, but it searched the policy instead of calling `calculate_discount`) |
 
 ## Roadmap
 
